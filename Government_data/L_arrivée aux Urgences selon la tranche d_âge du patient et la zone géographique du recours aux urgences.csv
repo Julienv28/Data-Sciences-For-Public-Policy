@@ -1,0 +1,66 @@
+﻿Question;Modalités;TA - tous âges confondus;TAa - moins de 18 mois;TAb - entre 1 an et demi et 5 ans;TAc - entre 5 et 10 ans;TAd - entre 10 et 15 ans;TAe - entre 15 et 25 ans;TAf - entre 25 et 35 ans;TAg - entre 35 et 45 ans;TAh - entre 45 et 55 ans;TAi - entre 55 et 65 ans;TAj - entre 65 et 75 ans;TAk - entre 75 et 85 ans;TAl - 85 ans et plus;TAm - âge non renseigné
+Q1 - heure d'enregistrement;Q1 - ensemble des heures d'enregistrement;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q1 - heure d'enregistrement;Q1a - avant midi;2563,73;117,75;178,38;171,56;181,24;278,13;376,51;300,82;280,49;235,87;148,09;149,61;83,13;62,14
+Q1 - heure d'enregistrement;Q1b - de 12h à 16h;2741,76;122,08;170,17;211,1;260,97;316,39;370,75;292,31;277,25;241,08;128,08;155,03;122,28;74,28
+Q1 - heure d'enregistrement;Q1c - de 16h à 20h;2644,12;139,39;234,27;251,18;277,74;295,02;330,47;296,41;261,52;178,57;102,12;106,74;86,15;84,54
+Q1 - heure d'enregistrement;Q1d - de 20h à minuit;1969,16;125,46;202,97;168,12;130,84;269,58;317,72;230,49;166,3;112,45;68,68;75,28;40,52;60,75
+Q1 - heure d'enregistrement;Q1e - de minuit à 4h;643,73;44,0;52,84;25,24;20,95;121,49;115,82;85,48;60,83;29,36;19,11;20,28;17,95;30,36
+Q1 - heure d'enregistrement;Q1f - après 4h;340,5;17,49;29,85;12,25;9,99;38,23;64,11;51,69;35,89;31,4;12,42;14,61;5,64;16,92
+Q2 - délai arrivée-enregistrement;Q2 - ensemble des délais;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q2 - délai arrivée-enregistrement;Q2a - moins de 5 minutes;6106,33;317,33;519,32;465,48;511,7;726,79;879,97;707,23;638,01;475,31;278,38;294,32;208,44;84,06
+Q2 - délai arrivée-enregistrement;Q2b - entre 5 et 15 minutes;2791,27;140,45;190,51;205,01;228,91;391,76;407,92;335,98;269,56;202,34;120,16;164,05;101,1;33,51
+Q2 - délai arrivée-enregistrement;Q2c - plus de 15 minutes;931,4;39,56;59,69;65,45;63,31;112,4;161,1;106,87;101,35;89,0;56,25;38,36;24,69;13,37
+Q2 - délai arrivée-enregistrement;Q2d - délai non disponible;1074,0;68,83;98,96;103,51;77,8;87,89;126,39;107,12;73,38;62,08;23,7;24,82;21,46;198,05
+Q3 - contact avec le patient;Q3 - ensemble des contacts;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q3 - contact avec le patient;Q3a - le patient est en mesure de répondre;7176,25;105,91;167,88;251,53;419,01;1090,72;1323,01;1070,14;930,37;707,17;392,97;396,79;233,18;87,57
+Q3 - contact avec le patient;Q3b - l'accompagnant répond;2695,65;434,63;669,34;565,56;440,41;122,14;71,95;62,97;61,67;53,92;48,38;74,02;70,68;19,99
+Q3 - contact avec le patient;Q3c - pas d'interrogation possible;292,65;15,55;14,48;8,88;10,05;30,52;47,38;29,37;31,64;20,27;18,01;27,05;38,32;1,13
+Q3 - contact avec le patient;Q3d - le patient refuse de répondre;227,92;8,95;14,54;10,09;11,13;33,78;42,8;30,44;20,25;10,16;7,87;9,02;4,48;24,42
+Q3 - contact avec le patient;Q3e - non renseigné;510,53;1,13;2,24;3,38;1,13;41,69;90,25;64,29;38,36;37,22;11,28;14,67;9,02;195,87
+Q4 - l'accompagnant est…;Q4 - ensemble des patients avec ou sans accompagnant;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q4 - l'accompagnant est…;Q4a - le père ou la mère;2962,47;492,87;756,46;712,37;699,15;230,14;18,01;14,55;7,85;5,55;1,09;2,22;2,26;19,95
+Q4 - l'accompagnant est…;Q4b - une autre personne de la famille;318,5;0,0;11,04;27,95;40,12;50,32;30,27;32,48;30,15;32,4;19,0;20,2;23,47;1,11
+Q4 - l'accompagnant est…;Q4c - est un enseignant ou un éducateur;34,62;0,0;2,22;7,87;16,67;4,5;1,13;1,13;1,1;0,0;0,0;0,0;0,0;0,0
+Q4 - l'accompagnant est…;Q4d - une autre personne;193,68;0,0;3,27;7,84;27,82;56,05;31,49;19,06;19,05;11,21;8,93;5,59;2,24;1,13
+Q4 - l'accompagnant est…;Q4e - non renseigné;414,52;1,11;8,89;8,91;3,34;34,89;60,71;49,46;44,94;42,73;40,53;63,98;52,77;2,27
+Q4 - l'accompagnant est…;Q4f - patients non interrogés (question filtrée);6979,22;72,19;86,61;74,52;94,63;942,93;1433,77;1140,53;979,19;736,84;408,95;429,57;274,95;304,54
+Q5 - mode d'arrivée;Q5 - ensemble des arrivées de patient;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q5 - mode d'arrivée;Q5a - par ses propres moyen ou ceux de l'accompagnant pour un enfant mineur;5916,01;418,99;631,45;597,41;596,97;717,54;854,41;682,31;565,07;417,1;203,09;138,01;48,02;45,65
+Q5 - mode d'arrivée;Q5b - véhicule conduit par un tiers;1348,27;33,16;57,69;73,12;76,82;224,24;225,3;177,28;170,34;129,07;72,77;67,09;29,0;12,39
+Q5 - mode d'arrivée;Q5c - taxi ou ambulance privée;746,29;15,45;28,69;;22,17;36,09;77,66;62,96;75,34;70,86;73,17;130,5;127,95;
+Q5 - mode d'arrivée;Q5d - par les forces de l'ordre sous contrainte;93,45;0,0;0,0;0,0;;25,9;19,15;20,24;16,93;;6,72;0,0;0,0;
+Q5 - mode d'arrivée;Q5e - véhicule des sapeurs-pompiers;1202,92;21,99;48,49;67,95;94,71;161,91;165,41;139,53;126,01;114,72;66,49;99,16;74,1;22,46
+Q5 - mode d'arrivée;Q5f - SMUR;81,84;3,3;5,52;;;4,49;11,27;;;;7,87;10,11;;0,0
+Q5 - mode d'arrivée;Q5g - ne sait pas;11,24;0,0;0,0;;0,0;0,0;0,0;;;;0,0;4,5;;0,0
+Q5 - mode d'arrivée;Q5h - non renseigné;982,42;48,79;67,63;56,62;63,26;84,39;132,01;106,03;66,56;57,56;22,52;36,11;22,53;218,43
+Q5 - mode d'arrivée;Q5i - patients non interrogés (question filtrée);520,57;24,5;29,02;18,98;21,18;64,29;90,18;59,81;51,9;30,42;25,87;36,08;42,8;25,55
+Q6 - provenance des patients;Q6 - ensemble de la provenance des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q6 - provenance des patients;Q6a - domicile;6684,8;442,3;653,4;533,84;502,64;815,12;908,42;711,55;639,19;551,15;337,96;341,5;188,45;59,29
+Q6 - provenance des patients;Q6b - voie publique, travail, école…;1947,98;26,42;86,28;184,56;262,38;262,96;346,97;291,04;247,04;125,76;38,23;46,14;12,28;17,92
+Q6 - provenance des patients;Q6c - établissement de santé;139,29;4,42;;8,76;11,12;;12,33;14,52;15,63;7,85;14,53;;15,69;1,11
+Q6 - provenance des patients;Q6d - structure médico-sociale;168,05;6,59;;5,6;6,68;11,26;;;7,86;10,05;10,14;30,38;63,84;1,11
+Q6 - provenance des patients;Q6e - maison médicale de garde;25,74;0,0;;4,43;0,0;;;;3,35;4,52;3,37;;3,34;0,0
+Q6 - provenance des patients;Q6f - autre provenance;330,25;15,37;26,76;27,79;16,62;35,92;53,94;39,35;29,3;41,42;19,12;14,62;5,61;4,45
+Q6 - provenance des patients;Q6g - non renseigné;1086,32;46,57;65,42;55,51;61,1;117,03;154,55;134,22;88,04;57,55;29,27;33,84;23,67;219,57
+Q6 - provenance des patients;Q6h - patients non interrogés (question filtrée);520,57;24,5;29,02;18,98;21,18;64,29;90,18;59,81;51,9;30,42;25,87;36,08;42,8;25,55
+Q7 - arrivée programmée;Q7 - ensemble des patients attendus ou non;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q7 - arrivée programmée;Q7a - patient non attendu;8427,86;423,84;713,42;695,57;724,21;1092,79;1230,88;999,44;859,44;663,43;350,58;365,12;236,45;72,71
+Q7 - arrivée programmée;Q7b - patient non attendu mais adressé par un médecin libéral;415,89;30,74;27,59;28,67;19,83;23,63;44,95;29,28;49,43;49,32;41,49;39,46;25,87;5,64
+Q7 - arrivée programmée;Q7c - patient attendu en non programmé pour accéder au plateau technique pour recevoir des soins urgents;178,28;;15,48;;14,32;;22,34;15,69;13,52;15,73;;20,19;;3,3
+Q7 - arrivée programmée;Q7d - patient attendu en programmé (prévu depuis plus de 24 heures) pour une hospitalisation;24,42;;;;3,3;;4,47;3,39;3,34;;;;0,0;0,0
+Q7 - arrivée programmée;Q7e - patient reconvoqué pour des soins aux urgences;175,75;26,26;;23,3;27,79;12,38;22,47;17,82;11,19;;;;;0,0
+Q7 - arrivée programmée;Q7f - non renseigné;1066,78;50,94;67,56;59,84;69,98;89,89;140,93;111,53;76,55;57,49;37,07;49,44;34,87;220,67
+Q7 - arrivée programmée;Q7g - patients non interrogés (question filtrée);614,01;24,5;29,02;18,98;22,29;90,19;109,33;80,05;68,83;32,68;32,6;36,08;42,8;26,68
+Q8 - dernières 24 heures;Q8 - ensemble des patients venus ou non aux urgences dans les dernières 24 heures;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q8 - dernières 24 heures;Q8a - le patient s'est rendu dans la même structure dans les dernières 24 heures;341,36;38,36;28,57;23,27;26,71;30,17;50,62;47,25;34,71;23,57;11,22;17,96;4,44;4,53
+Q8 - dernières 24 heures;Q8b - le patient s'est rendu dans une autre structure dans les dernières 24 heures;154,29;6,56;11,01;10,03;8,78;24,7;32,64;17,95;19,1;11,24;4,48;3,35;3,34;1,11
+Q8 - dernières 24 heures;Q8c - le patient ne s'est pas rendu aux urgences dans les dernières 24 heures;8707,37;445,81;731,25;726,21;753,96;1080,51;1238,47;995,88;878,58;702,62;393,13;414,72;270,22;76,0
+Q8 - dernières 24 heures;Q8d - non renseigné;1085,96;50,95;68,64;60,97;69,98;93,28;144,32;116,06;81,08;58,62;37,07;49,44;34,87;220,67
+Q8 - dernières 24 heures;Q8e - patients non interrogés (question filtrée);614,01;24,5;29,02;18,98;22,29;90,19;109,33;80,05;68,83;32,68;32,6;36,08;42,8;26,68
+Q9 -7 derniers jours;Q9 - ensemble des patients venus ou non aux urgences au cours des 7 derniers jours;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Q9 -7 derniers jours;Q9a - le patient s'est rendu dans la même structure au cours des 7 derniers jours;455,33;32,74;45,08;35,35;28,84;39,3;58,34;75,29;48,27;37,09;14,62;24,72;8,93;6,74
+Q9 -7 derniers jours;Q9b - le patient s'est rendu dans une autre structure au cours des 7 derniers jours;177,85;6,52;6,63;11,01;11,09;20,13;37,16;17,93;24,76;16,79;15,73;6,74;3,36;0,0
+Q9 -7 derniers jours;Q9c - le patient ne s'est pas rendu aux urgences au cours des 7 derniers jours;8562,03;449,3;719,1;713,14;749,52;1075,95;1221,71;967,88;858,22;683,56;378,47;404,56;265,72;74,9
+Q9 -7 derniers jours;Q9d - non renseigné;1093,78;53,11;68,64;60,97;69,98;93,28;148,85;116,06;82,2;58,62;37,07;49,44;34,87;220,67
+Q9 -7 derniers jours;Q9e - patients non interrogés (question filtrée);614,01;24,5;29,02;18,98;22,29;90,19;109,33;80,05;68,83;32,68;32,6;36,08;42,8;26,68
+

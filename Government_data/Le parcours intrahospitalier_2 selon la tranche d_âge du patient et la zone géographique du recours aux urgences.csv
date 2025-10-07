@@ -1,0 +1,79 @@
+﻿Zone;Question;Modalités;TA - tous âges confondus;TAa - moins de 5 ans;TAb - entre 5 et 10 ans;TAc - entre 20 et 50 ans;TAd - entre 50 et 65 ans;TAe - entre 65 et 80 ans;TAf - 80 ans et plus;TAg - âge non renseigné
+Ile-de-France;Q55 - service d'hospitalisation;Q55 - ensemble des patients (service d'hospitalisation);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q55 - service d'hospitalisation;Q55a - service de médecine;819,87;109,91;95,02;141,68;109,12;134,8;204,52;24,81
+Ile-de-France;Q55 - service d'hospitalisation;Q55b - chirurgie;345,55;16,78;43,67;114,47;51,62;53,97;58,32;6,72
+Ile-de-France;Q55 - service d'hospitalisation;Q55c - obstétrique;16,71;1,08;1,09;13,4;0,0;0,0;1,13;0,0
+Ile-de-France;Q55 - service d'hospitalisation;Q55d - soins intensifs ou réanimation;116,62;1,11;5,56;22,42;24,76;34,78;25,73;2,27
+Ile-de-France;Q55 - service d'hospitalisation;Q55e - bloc opératoire;25,58;0,0;6,62;8,89;3,32;4,51;2,24;0,0
+Ile-de-France;Q55 - service d'hospitalisation;Q55f - retour en soins de suite et de réadaptation ou en soins de longue durée;10,15;0,0;0,0;0,0;0,0;2,23;7,92;0,0
+Ile-de-France;Q55 - service d'hospitalisation;Q55g - psychiatrie;78,69;0,0;3,34;51,72;14,61;3,37;1,13;4,52
+Ile-de-France;Q55 - service d'hospitalisation;Q55h - non renseigné;88,43;23,24;15,54;16,94;9,03;3,39;12,39;7,9
+Ile-de-France;Q55 - service d'hospitalisation;Q55i - patients non interrogés car non hospitalisés;9401,39;1282,52;2114,93;3793,39;1122,48;506,87;298,42;282,78
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56 - ensemble des patients (délai de décision d'hospitalisation);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56a - moins d'une heure;220,19;38,24;37,43;47,06;23,49;33,62;33,64;6,71
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56b - entre une et deux heures;266,1;36,57;40,04;73,93;31,51;31,46;49,19;3,4
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56c - entre deux et quatre heures;389,55;27,46;41,11;96,54;66,31;61,61;88,61;7,91
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56d - entre quatre et huit heures;381,95;21,05;30,08;89,98;56,17;83,32;90,09;11,25
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56e - plus de huit heures;145,27;4,43;5,55;42,81;28,21;22,52;32,69;9,06
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56f - non renseigné;98,54;24,38;16,63;19,19;6,77;4,52;19,16;7,9
+Ile-de-France;Q56 - délai de décision d'hospitalisation;Q56g - patients non interrogés car non hospitalisés;9401,39;1282,52;2114,93;3793,39;1122,48;506,87;298,42;282,78
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57 - ensemble des patients (délai d'obtention d'une place d'hospitalisation);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57a - moins d'une heure;134,15;25,14;27,41;29,08;14,49;15,66;16,79;5,58
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57b - entre une et deux heures;199,79;34,31;35,54;59,4;16,85;25,77;25,65;2,27
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57c - entre deux et quatre heures;350,18;35,16;44,6;91,98;49,52;51,55;70,58;6,79
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57d - entre quatre et huit heures;438,61;22,14;34,43;98,87;75,21;87,7;105,63;14,63
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57e - plus de huit heures;278,03;11,0;13,34;67,59;49,62;50,73;76,7;9,06
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57f - non renseigné;100,85;24,38;15,54;22,59;6,77;5,65;18,03;7,9
+Ile-de-France;Q57 - délai d'obtention d'une place d'hospitalisation;Q57g - patients non interrogés car non hospitalisés;9401,39;1282,52;2114,93;3793,39;1122,48;506,87;298,42;282,78
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58 - ensemble des patients (délai entre la décision et l'obtention d'une place d'hospitalisation);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58a - moins de 15 minutes;647,64;74,88;93,97;171,54;79,62;99,81;114,33;13,48
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58b - entre 15 minutes et une heure;322,9;29,8;25,75;90,99;51,85;50,44;62,78;11,28
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58c - entre une heure et quatre heures;259,29;15,39;27,84;55,09;39,32;47,33;63,03;11,3
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58d - plus de 4 heures;167,57;7,68;6,66;29,31;34,91;32,68;54,07;2,27
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58e - non renseigné;104,2;24,38;16,63;22,59;6,77;6,79;19,16;7,9
+Ile-de-France;Q58 - délai entre la décision et l'obtention d'une place d'hospitalisation;Q58f - patients non interrogés car non hospitalisés;9401,39;1282,52;2114,93;3793,39;1122,48;506,87;298,42;282,78
+Ile-de-France;Q59 - nombre d'appels pour trouver une place au patient;Q59 - ensemble des patients (nombre d'appels pour trouver une place au patient);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q59 - nombre d'appels pour trouver une place au patient;Q59a - un seul appel;1115,2;110,09;137,54;278,24;161,65;178,5;217,63;31,57
+Ile-de-France;Q59 - nombre d'appels pour trouver une place au patient;Q59b - plusieurs appels;285,56;17,71;17,77;64,16;42,91;54,03;82,24;6,75
+Ile-de-France;Q59 - nombre d'appels pour trouver une place au patient;Q59c - non renseigné;100,84;24,33;15,54;27,13;7,91;4,52;13,52;7,9
+Ile-de-France;Q59 - nombre d'appels pour trouver une place au patient;Q59d - patients non interrogés car non hospitalisés;9401,39;1282,52;2114,93;3793,39;1122,48;506,87;298,42;282,78
+Ile-de-France;Q60 - adaptation du service d'hospitalisation;Q60 - ensemble des patients (adaptation du service d'hospitalisation);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q60 - adaptation du service d'hospitalisation;Q60a - service adapté à la pathologie;1071,33;111,14;130,92;261,36;147,07;178,43;214,25;28,16
+Ile-de-France;Q60 - adaptation du service d'hospitalisation;Q60b - service non adapté à la pathologie;118,11;1,11;5,53;21,41;19,17;27,06;37,05;6,77
+Ile-de-France;Q60 - adaptation du service d'hospitalisation;Q60c - non renseigné;62,65;17,69;9,99;11,28;6,77;1,13;10,16;5,64
+Ile-de-France;Q60 - adaptation du service d'hospitalisation;Q60d - patients non interrogés car non hospitalisés ou hospitalisés dans un autre établissement;9650,91;1304,72;2139,34;3868,86;1161,93;537,3;350,34;288,42
+Ile-de-France;Q61 - lit du service receveur;Q61 - ensemble des patients (lit du service receveur);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q61 - lit du service receveur;Q61a - lit conventionnel;1160,35;109,02;136,45;268,12;161,74;202,16;247,94;34,93
+Ile-de-France;Q61 - lit du service receveur;Q61b - lit supplémentaire;10,01;1,07;0,0;2,23;3,4;2,21;1,1;0,0
+Ile-de-France;Q61 - lit du service receveur;Q61c - brancard;14,69;0,0;0,0;10,16;1,13;1,13;2,27;0,0
+Ile-de-France;Q61 - lit du service receveur;Q61d - non renseigné;67,04;19,84;9,99;13,54;6,74;1,13;10,16;5,64
+Ile-de-France;Q61 - lit du service receveur;Q61e - patients non interrogés car non hospitalisés ou hospitalisés dans un autre établissement;9650,91;1304,72;2139,34;3868,86;1161,93;537,3;350,34;288,42
+Ile-de-France;Q62 - mise en place du plan hôpital en tension ou non;Q62 - ensemble des patients (plan hôpital en tension);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q62 - mise en place du plan hôpital en tension ou non;Q62a - admission réalisée dans le cadre du plan hôpital en tension;7,77;0,0;1,13;1,13;0,0;1,11;2,19;2,21
+Ile-de-France;Q62 - mise en place du plan hôpital en tension ou non;Q62b - admission réalisée en dehors du cadre du plan hôpital en tension;1179,57;110,09;135,38;280,51;167,37;204,39;249,12;32,72
+Ile-de-France;Q62 - mise en place du plan hôpital en tension ou non;Q62c - non renseigné;64,75;19,84;9,94;12,41;5,64;1,13;10,16;5,64
+Ile-de-France;Q62 - mise en place du plan hôpital en tension ou non;Q62d - patients non interrogés car non hospitalisés ou hospitalisé dans un autre établissement;9650,91;1304,72;2139,34;3868,86;1161,93;537,3;350,34;288,42
+Ile-de-France;Q63 - mise en place d'une procédure particulière d'hébergement ou non;Q63 - ensemble des patients (mise en place d'une procédure particulière d'hébergement);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q63 - mise en place d'une procédure particulière d'hébergement ou non;Q63a - admission réalisée dans le cadre d'une procédure particulière d'hébergement;32,57;1,13;3,35;10,11;0,0;7,93;6,71;3,34
+Ile-de-France;Q63 - mise en place d'une procédure particulière d'hébergement ou non;Q63b - admission réalisée en dehors du cadre d'une procédure particulière d'hébergement;1154,77;108,96;133,15;271,54;167,37;197,57;244,6;31,59
+Ile-de-France;Q63 - mise en place d'une procédure particulière d'hébergement ou non;Q63c - non renseigné;64,75;19,84;9,94;12,41;5,64;1,13;10,16;5,64
+Ile-de-France;Q63 - mise en place d'une procédure particulière d'hébergement ou non;Q63d - patients non interrogés car non hospitalisés ou hospitalisé dans un autre établissement;9650,91;1304,72;2139,34;3868,86;1161,93;537,3;350,34;288,42
+Ile-de-France;Q64 - intervention de l'administrateur de garde ou pas;Q64 - ensemble des patients (intervention de l'administrateur de garde);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q64 - intervention de l'administrateur de garde ou pas;Q64a - intervention de l'administrateur de garde;10,0;0,0;2,22;3,33;2,24;1,1;1,11;0,0
+Ile-de-France;Q64 - intervention de l'administrateur de garde ou pas;Q64b - pas d'intervention de l'administrateur de garde;1177,33;110,09;134,29;278,31;165,13;204,39;250,2;34,93
+Ile-de-France;Q64 - intervention de l'administrateur de garde ou pas;Q64c - non renseigné;64,75;19,84;9,94;12,41;5,64;1,13;10,16;5,64
+Ile-de-France;Q64 - intervention de l'administrateur de garde ou pas;Q64d - patients non interrogés car non hospitalisés ou hospitalisés dans un autre établissement;9650,91;1304,72;2139,34;3868,86;1161,93;537,3;350,34;288,42
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65 - ensemble des patients (type d'établissement accueillant le patient hospitalisé);10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65a - public;148,31;16,63;15,58;49,59;24,78;18,02;20,31;3,39
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65b - privé;73,22;1,13;3,27;22,51;12,41;10,15;23,74;0,0
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65c - privé non lucratif;7,87;0,0;0,0;1,1;2,26;0,0;4,5;0,0
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65d - non renseigné;20,12;4,43;5,55;2,26;0,0;2,26;3,36;2,26
+Ile-de-France;Q65 -type d'établissement accueillant le patient hospitalisé;Q65e - patients non interrogés car non hospitalisés ou hospitalisés dans un autre établissement;10653,48;1412,45;2261,37;4087,45;1295,49;713,5;559,88;323,34
+Ile-de-France;Q66 - motif du transfert;Q66 - motif du transfert;10903,0;1434,65;2285,78;4162,91;1334,94;743,93;611,8;328,99
+Ile-de-France;Q66 - motif du transfert;Q66a - défaut de plateau technique;102,02;8,87;16,6;37,12;18,04;12,38;5,63;3,39
+Ile-de-France;Q66 - motif du transfert;Q66b - manque de place;99,26;6,66;2,26;21,44;14,67;13,56;40,67;0,0
+Ile-de-France;Q66 - motif du transfert;Q66c - choix du patient;12,38;0,0;0,0;5,63;3,39;1,11;2,26;0,0
+Ile-de-France;Q66 - motif du transfert;Q66d - retour vers l'établissement d'origine;11,23;0,0;0,0;7,89;2,22;1,13;0,0;0,0
+Ile-de-France;Q66 - motif du transfert;Q66e - non renseigné;24,62;6,66;5,55;3,39;1,13;2,26;3,36;2,26
+Ile-de-France;Q66 - motif du transfert;Q66f - patients non interrogés car non hospitalisés ou hospitalisés dans le même établissement;10653,48;1412,45;2261,37;4087,45;1295,49;713,5;559,88;323,34
+

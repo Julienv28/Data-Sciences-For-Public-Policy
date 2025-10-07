@@ -1,0 +1,132 @@
+﻿Zone;Question;Modalités;TA - tous âges confondus;TAa - moins de 18 mois;TAb - entre 1 an et demi et 5 ans;TAc - entre 5 et 10 ans;TAd - entre 10 et 15 ans;TAe - entre 15 et 25 ans;TAf - entre 25 et 35 ans;TAg - entre 35 et 45 ans;TAh - entre 45 et 55 ans;TAi - entre 55 et 65 ans;TAj - entre 65 et 75 ans;TAk - entre 75 et 85 ans;TAl - 85 ans et plus;TAm - âge non renseigné
+Ile-de-France;Q34 - délai d'évaluation;Q34 - ensemble des délais;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q34 - délai d'évaluation;Q34a - strictement moins de 5 minutes;4677,88;243,65;346,47;326,01;385,74;583,72;704,77;537,34;467,42;351,03;224,46;234,48;165,92;106,89
+Ile-de-France;Q34 - délai d'évaluation;Q34b - entre 5 et 15 minutes;2949,31;166,3;237,12;240,23;215,82;365,33;418,71;356,73;296,95;211,29;113,63;140,56;107,71;78,92
+Ile-de-France;Q34 - délai d'évaluation;Q34c - entre 15 et 30 minutes;1632,08;71,99;136,23;119,55;127,63;176,78;228,37;206,11;164,05;144,9;78,56;77,8;42,73;57,36
+Ile-de-France;Q34 - délai d'évaluation;Q34d - entre 30 et 60 minutes;902,1;24,36;58,76;72,39;65,79;113,27;140,3;98,66;92,17;77,66;37,06;45,06;22,44;54,19
+Ile-de-France;Q34 - délai d'évaluation;Q34e - une heure et plus;493,97;11,16;33,4;32,54;37,99;67,46;78,73;47,13;58,31;37,09;23,65;21,39;16,87;28,25
+Ile-de-France;Q34 - délai d'évaluation;Q34f - délai non disponible;247,66;48,71;56,49;48,74;48,76;12,28;4,51;11,23;3,39;6,77;1,13;2,26;0,0;3,38
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35 - ensemble des délais de prise en charge;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35a - strictement moins de 5 minutes;557,23;28,36;36,23;35,08;58,58;64,77;71,58;64,84;60,24;40,22;31,41;32,42;23,43;10,07
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35b - entre 5 et 15 minutes;1161,62;51,62;97,81;83,89;93,12;141,95;173,47;131,93;116,35;93,72;58,2;63,82;41,13;14,61
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35c - entre 15 et 30 minutes;1608,79;102,04;144,18;127,12;145,11;184,94;232,35;178,7;143,47;125,43;75,06;70,84;54,98;24,59
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35d - entre 30 et 60 minutes;2299,01;139,58;192,27;186,0;185,33;288,41;331,29;259,43;223,49;174,22;97,79;119,2;75,22;26,77
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35e - entre 1 et 2 heures;2273,26;117,94;202,33;186,53;176,65;275,44;337,76;267,64;230,06;172,03;93,27;111,35;69,75;32,51
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35f - deux heures et plus;1744,06;55,01;115,01;132,38;136,29;236,13;255,41;205,86;201,6;137,43;88,9;89,04;68,64;22,38
+Ile-de-France;Q35 - délai de prise en charge médico-soignante;Q35g - délai non disponible;1259,01;71,62;80,65;88,45;86,64;127,22;173,54;148,81;107,08;85,69;33,87;34,88;22,51;198,07
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36 - ensemble des délais évaluation et PEC;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36a - strictement moins de 5 minutes;1381,39;55,12;108,31;112,78;123,17;168,85;185,88;157,67;147,56;105,06;75,13;67,2;55,71;18,97
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36b - entre 5 et 15 minutes;1637,85;82,45;130,95;109,6;151,92;199,44;241,8;184,0;151,21;140,9;71,65;89,81;58,26;25,85
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36c - entre 15 et 30 minutes;1579,43;105,26;147,71;120,38;122,77;179,39;238,25;165,09;159,42;111,11;81,97;74,22;49,32;24,54
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36d - entre 30 et 60 minutes;1905,37;120,76;157,85;150,63;153,51;258,29;265,48;220,27;188,52;141,69;70,83;101,2;53,99;22,36
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36e - entre 1 et 2 heures;1803,05;87,12;154,81;166,5;152,07;206,89;273,42;220,47;172,87;138,37;70,82;77,58;63,06;19,05
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36f - deux heures et plus;1333,56;43,83;87,08;91,12;91,65;178,77;197,02;159,79;155,62;105,91;73,09;76,66;52,84;20,16
+Ile-de-France;Q36 - délai entre l'évaluation et la prise en charge médico-soignante;Q36g - délai non disponible;1262,36;71,62;81,76;88,45;86,64;127,22;173,54;149,91;107,08;85,69;35,0;34,88;22,51;198,07
+Ile-de-France;Q37 - prise en charge des patients dans un circuit court ou non;Q37 - ensemble des prises en charge;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q37 - prise en charge des patients dans un circuit court ou non;Q37a - circuit court à l'intérieur de la structure des urgences;1923,93;47,14;117,37;152,39;179,37;250,16;329,31;241,57;208,66;164,89;71,73;87,63;51,35;22,36
+Ile-de-France;Q37 - prise en charge des patients dans un circuit court ou non;Q37b - patients non pris en charge dans un circuit court;6441,33;382,49;539,08;481,24;510,39;790,31;888,95;738,13;649,15;496,47;311,26;345,18;233,65;75,03
+Ile-de-France;Q37 - prise en charge des patients dans un circuit court ou non;Q37c - non réponse;2537,75;136,54;212,03;205,83;191,96;278,38;357,12;277,5;224,48;167,37;95,51;88,75;70,67;231,6
+Ile-de-France;Q38 - patients ayant eu un acte d'imagerie ou non;Q38 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q38 - patients ayant eu un acte d'imagerie ou non;Q38a - patients ayant eu un acte d'imagerie;4244,17;99,06;173,64;318,83;475,8;477,7;553,33;468,14;421,65;345,66;236,87;322,59;224,59;126,32
+Ile-de-France;Q38 - patients ayant eu un acte d'imagerie ou non;Q38b - patients n'ayant pas eu d'acte d'imagerie;6325,43;420,59;638,34;471,92;356,06;822,08;981,42;756,39;646,0;474,04;235,99;196,71;123,22;202,67
+Ile-de-France;Q38 - patients ayant eu un acte d'imagerie ou non;Q38c - non réponse;333,4;46,52;56,49;48,71;49,87;19,06;40,64;32,67;14,64;9,03;5,64;2,26;7,87;0,0
+Ile-de-France;Q39 - patients ayant eu un acte d'imagerie conventionnelle ou non;Q39 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q39 - patients ayant eu un acte d'imagerie conventionnelle ou non;Q39a - patients ayant eu un acte d'imagerie conventionnelle;3468,47;81,47;159,37;290,3;444,93;387,96;414,37;347,05;334,2;279,42;178,5;253,94;193,14;103,82
+Ile-de-France;Q39 - patients ayant eu un acte d'imagerie conventionnelle ou non;Q39b - patients n'ayant pas eu d'acte d'imagerie conventionnelle;763,33;17,58;14,27;28,53;30,87;86,41;138,95;119,96;87,46;63,99;58,37;67,51;31,44;17,99
+Ile-de-France;Q39 - patients ayant eu un acte d'imagerie conventionnelle ou non;Q39c - non réponse;12,36;0,0;0,0;0,0;0,0;3,33;0,0;1,13;0,0;2,26;0,0;1,13;0,0;4,51
+Ile-de-France;Q39 - patients ayant eu un acte d'imagerie conventionnelle ou non;Q39d - patients non interrogés (question filtrée);6658,83;467,11;694,83;520,63;405,92;841,14;1022,06;789,07;660,64;483,07;241,63;198,96;131,09;202,67
+Ile-de-France;Q40 - patients ayant eu un acte d'imagerie non conventionnelle ou non;Q40 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q40 - patients ayant eu un acte d'imagerie non conventionnelle ou non;Q40a - patients ayant eu un acte d'imagerie non conventionnelle;1129,17;23,04;17,63;38,41;34,18;106,57;173,61;150,3;130,18;117,84;90,98;130,52;79,82;36,1
+Ile-de-France;Q40 - patients ayant eu un acte d'imagerie non conventionnelle ou non;Q40b - patients n'ayant pas eu d'acte d'imagerie conventionnelle;3102,63;76,02;156,01;280,42;441,62;370,0;376,36;315,61;288,09;226,69;145,88;192,07;144,77;89,1
+Ile-de-France;Q40 - patients ayant eu un acte d'imagerie non conventionnelle ou non;Q40c - non réponse;12,36;0,0;0,0;0,0;0,0;1,13;3,36;2,23;3,39;1,13;0,0;0,0;0,0;1,13
+Ile-de-France;Q40 - patients ayant eu un acte d'imagerie non conventionnelle ou non;Q40d - patients non interrogés (question filtrée);6658,83;467,11;694,83;520,63;405,92;841,14;1022,06;789,07;660,64;483,07;241,63;198,96;131,09;202,67
+Ile-de-France;Q41 - patients ayant eu un acte de biologie ou non;Q41 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q41 - patients ayant eu un acte de biologie ou non;Q41a - patients ayant eu un acte de biologie;3190,29;97,69;117,99;79,44;85,09;318,42;472,34;377,47;373,97;333,7;256,25;330,5;243,73;103,7
+Ile-de-France;Q41 - patients ayant eu un acte de biologie ou non;Q41b - patients n'ayant pas eu d'acte de biologie;7378,2;421,96;693,99;709,09;746,77;981,37;1063,54;848,16;693,68;486,01;216,61;187,66;104,08;225,29
+Ile-de-France;Q41 - patients ayant eu un acte de biologie ou non;Q41c - non réponse;334,51;46,52;56,49;50,92;49,87;19,06;39,51;31,57;14,64;9,03;5,64;3,39;7,87;0,0
+Ile-de-France;Q42 - patients ayant eu un autre acte diagnostic ou non;Q42 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q42 - patients ayant eu un autre acte diagnostic ou non;Q42a - patients ayant eu un autre acte de diagnostic;2538,38;36,24;57,24;61,76;63,08;220,13;355,89;318,27;334,76;287,52;222,41;302,42;218,95;59,72
+Ile-de-France;Q42 - patients ayant eu un autre acte diagnostic ou non;Q42b - patients n'ayant pas eu d'autres actes de diagnostic;8026,75;483,4;754,75;726,77;768,77;1077,42;1179,99;905,1;732,89;532,18;250,45;216,87;128,86;269,27
+Ile-de-France;Q42 - patients ayant eu un autre acte diagnostic ou non;Q42c - non réponse;337,87;46,52;56,49;50,92;49,87;21,29;39,51;33,83;14,64;9,03;5,64;2,26;7,87;0,0
+Ile-de-France;Q43 - patients ayant eu un acte de soins ou non;Q43 - ensemble des patients (acte de soins);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q43 - patients ayant eu un acte de soins ou non;Q43a - patients ayant eu un acte de soins;3871,37;131,71;282,54;320,16;350,44;439,78;486,89;393,69;395,75;306,28;188,56;258,5;196,38;120,67
+Ile-de-France;Q43 - patients ayant eu un acte de soins ou non;Q43b - patients n'ayant pas eu d'acte de soins;6688,18;387,93;529,45;468,37;481,42;855,54;1047,85;829,7;670,8;513,42;284,3;259,66;151,43;208,32
+Ile-de-France;Q43 - patients ayant eu un acte de soins ou non;Q43c - non réponse;343,46;46,52;56,49;50,92;49,87;23,53;40,64;33,81;15,75;9,03;5,64;3,39;7,87;0,0
+Ile-de-France;Q44 - patients ayant eu un avis spécialisé ou non;Q44 - ensemble des patients (avis spécialisé);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q44 - patients ayant eu un avis spécialisé ou non;Q44a - patients ayant eu un avis spécialisé;1827,79;52,85;98,39;100,51;114,21;200,94;261,5;204,34;203,36;191,0;120,1;160,57;75,15;44,86
+Ile-de-France;Q44 - patients ayant eu un avis spécialisé ou non;Q44b - patients n'ayant pas eu d'avis spécialisé;8731,75;466,8;713,6;688,02;717,64;1095,5;1273,24;1019,05;863,19;628,7;352,76;356,47;272,66;284,13
+Ile-de-France;Q44 - patients ayant eu un avis spécialisé ou non;Q44c - non réponse;343,45;46,52;56,49;50,92;49,87;22,4;40,64;33,81;15,75;9,03;5,64;4,52;7,87;0,0
+Ile-de-France;Q45 - patients ayant eu un une prise en charge en salle d'accueil des urgences vitales ou non;Q45 - ensemble des patients (prise en charge en salle d'accueil des urgences vitales);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q45 - patients ayant eu un une prise en charge en salle d'accueil des urgences vitales ou non;Q45a - patients ayant été pris en charge en salle d'accueil des urgences vitales;451,59;11,05;11,12;6,62;13,32;35,81;42,7;43,67;45,94;68,45;45,99;73,03;43,75;10,16
+Ile-de-France;Q45 - patients ayant eu un une prise en charge en salle d'accueil des urgences vitales ou non;Q45b - patients n'ayant pas eu de prise charge en salle d'accueil des urgences vitales;10110,17;508,6;800,87;783,01;818,54;1260,63;1492,05;1179,72;1020,59;751,25;426,87;445,14;304,06;318,83
+Ile-de-France;Q45 - patients ayant eu un une prise en charge en salle d'accueil des urgences vitales ou non;Q45c - non réponse;341,24;46,52;56,49;49,82;49,87;22,4;40,64;33,81;15,77;9,03;5,64;3,39;7,87;0,0
+Ile-de-France;Q46 - patients ayant été hospitalisés ou non en UHCD;Q46 - ensemble des patients hospitalisés ou non en UHCD;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q46 - patients ayant été hospitalisés ou non en UHCD;Q46a - patients hospitalisés en UHCD durant le passage aux urgences;668,84;22,97;23,09;14,26;13,07;47,03;73,01;62,93;79,86;78,5;65,21;80,9;85,48;22,54
+Ile-de-France;Q46 - patients ayant été hospitalisés ou non en UHCD;Q46b - patients n'ayant pas été en UHCD;9888,47;496,68;788,9;775,37;818,79;1249,41;1459,5;1159,36;985,56;741,2;407,64;437,26;262,33;306,45
+Ile-de-France;Q46 - patients ayant été hospitalisés ou non en UHCD;Q46c - non réponse;345,69;46,52;56,49;49,82;49,87;22,4;42,87;34,91;16,88;9,03;5,64;3,39;7,87;0,0
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47 - ensemble des patients (durée passée en UHCD);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47a - strictement moins de 5 heures;154,19;14,18;12,0;5,45;8,67;12,24;14,54;12,29;13,41;14,48;12,32;17,85;15,64;1,11
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47b - entre 5 et 10 heures;133,03;2,18;7,74;5,53;3,27;7,83;21,29;14,59;14,63;17,86;15,73;10,08;11,17;1,13
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47c - 10 heures et plus;344,42;6,61;3,34;3,29;1,13;24,71;33,8;30,4;47,3;41,67;34,9;46,2;57,53;13,53
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47d - durée non disponible;37,21;0,0;0,0;0,0;0,0;2,26;3,38;5,64;4,51;4,49;2,26;6,77;1,13;6,77
+Ile-de-France;Q47 - patients - quelle que soit la durée passée en UHCD;Q47e - pas d’hospitalisation en UHCD durant le passage aux urgences;10234,16;543,2;845,39;825,19;868,66;1271,81;1502,38;1194,28;1002,44;750,23;413,28;440,65;270,2;306,45
+Ile-de-France;Q48 - patients ayant séjourné 30 mn ou non dans un couloir des urgences;Q48 - ensemble des patients;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q48 - patients ayant séjourné 30 mn ou non dans un couloir des urgences;Q48a - patients ayant séjourné plus de 30 mn dans un couloir du service des urgences;2461,91;68,31;140,14;112,33;139,49;295,28;370,83;301,99;274,93;232,17;169,12;188,34;143,1;25,87
+Ile-de-France;Q48 - patients ayant séjourné 30 mn ou non dans un couloir des urgences;Q48b - patients n'ayant pas séjourné au moins 30 mn dans un service des urgences;6131,49;391,17;567,07;555,48;550,37;765,68;848,96;693,06;597,33;429,07;237,38;252,27;160,93;82,7
+Ile-de-France;Q48 - patients ayant séjourné 30 mn ou non dans un couloir des urgences;Q48c - non réponse;2309,6;106,69;161,27;171,64;191,86;257,88;355,6;262,15;210,03;167,49;72,0;80,94;51,65;220,41
+Ile-de-France;Q49 - durée passée sur un brancard;Q49 - ensemble des patients (durée passée sur un brancard);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q49 - durée passée sur un brancard;Q49a - moins d’une heure;581,16;26,04;44,08;42,01;50,08;88,71;106,77;58,41;57,25;50,59;15,76;20,17;15,7;5,59
+Ile-de-France;Q49 - durée passée sur un brancard;Q49b - entre 1 et 3 heures;976,61;43,03;65,37;40,92;66,68;152,02;154,16;110,13;99,06;88,91;48,35;61,95;41,55;4,48
+Ile-de-France;Q49 - durée passée sur un brancard;Q49c - 3 heures et plus;1145,19;7,77;22,23;15,64;25,76;111,5;149,85;156,82;164,5;118,3;113,76;136,33;109,18;13,55
+Ile-de-France;Q49 - durée passée sur un brancard;Q49d - durée nulle;230,66;1,11;2,24;12,13;9,97;30,31;51,61;41,42;32,57;11,19;16,82;14,56;5,61;1,13
+Ile-de-France;Q49 - durée passée sur un brancard;Q49e - pas de réponse;7969,39;488,22;734,56;728,75;729,22;936,31;1112,98;890,42;728,93;559,74;283,8;288,54;183,64;304,25
+Ile-de-France;Q50 - délai passé aux urgences;Q50 - ensemble des patients (délai passé aux urgences);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q50 - délai passé aux urgences;Q50a - moins d’une demi-heure;501,64;31,84;52,88;47,55;24,54;79,76;88,75;65,17;40,39;25,72;12,35;9,02;7,84;15,8
+Ile-de-France;Q50 - délai passé aux urgences;Q50b - entre une demi-heure et une heure;1204,43;91,11;129,89;121,51;119,61;155,75;180,71;138,07;90,72;72,87;26,82;24,68;13,37;39,32
+Ile-de-France;Q50 - délai passé aux urgences;Q50c - entre une heure et deux heures;2855,68;178,92;291,27;292,18;317,59;360,8;413,37;316,47;234,09;167,0;85,28;81,97;43,54;73,21
+Ile-de-France;Q50 - délai passé aux urgences;Q50d - entre 2 heures et 3 heures;1990,2;123,29;169,07;167,32;195,37;247,94;281,5;219,83;213,09;141,42;66,19;74,02;30,25;60,91
+Ile-de-France;Q50 - délai passé aux urgences;Q50e - entre 3 heures et 4 heures;1348,11;58,25;104,93;111,06;98,92;176,43;204,68;144,91;131,46;108,91;51,54;71,85;44,71;40,46
+Ile-de-France;Q50 - délai passé aux urgences;Q50f - entre 4 heures et 8 heures;2061,15;56,18;102,77;88,76;115,79;226,21;294,86;262,38;236,1;210,33;138,32;152,96;115,59;60,9
+Ile-de-France;Q50 - délai passé aux urgences;Q50g - aa moins 8 heures;938,5;26,58;16,57;11,07;8,82;71,95;111,52;109,26;136,44;102,48;98,0;107,04;100,37;38,39
+Ile-de-France;Q50 - délai passé aux urgences;Q50h - non réponse;3,3;0,0;1,08;0,0;1,08;0,0;0,0;1,13;0,0;0,0;0,0;0,0;0,0;0,0
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51 - ensemble des patients (pathologie principale à la sortie);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51a - lésions traumatiques, empoisonnements et certaines autres conséquences de causes externes;3591,74;82,94;276,3;421,59;525,57;489,29;452,62;362,48;309,41;233,33;104,32;130,36;96,42;107,12
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51b - symptômes, signes et résultats anormaux d'examens cliniques et de laboratoire non classés ailleurs;1949,42;124,0;132,53;106,68;106,63;221,02;282,22;226,04;191,95;175,09;122,54;127,04;84,19;49,51
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51c - affections du système digestif;549,94;39,39;28,69;51,56;30,82;58,32;84,15;56,08;61,69;29,13;39,35;32,55;23,6;14,61
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51d - maladies endocriniennes, de la nutrition et du métabolisme et troubles immunitaires;54,99;;4,36;0,0;;;;;9,05;9,02;;6,74;11,22;1,13
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51e - maladies du système ostéo-articulaire, des muscles et du tissus conjonctif;643,88;9,89;23,06;23,24;28,91;87,56;102,15;107,86;98,68;62,78;35,85;25,74;13,45;24,71
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51f - affections de l'appareil respiratoire;693,39;135,87;144,35;47,25;21,09;53,79;78,59;39,3;33,7;30,36;24,77;31,44;24,72;28,16
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51g - troubles mentaux;444,14;;0,0;;11,01;58,44;80,94;81,0;94,54;54,12;23,7;16,86;;14,66
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51h - affections de l'appareil cardio-vasculaire;247,81;;;;;15,73;20,25;31,39;25,76;36,96;31,34;41,58;30,26;7,9
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51i - maladies du système nerveux;218,09;0,0;6,69;6,64;6,66;19,12;29,33;37,12;21,36;24,73;21,4;22,54;19,1;3,39
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51j - facteurs influant sur l'état de santé et motifs de recours aux services de santé;442,52;19,72;23,2;25,63;26,63;75,39;84,46;70,75;40,43;26,91;11,12;13,51;7,87;16,93
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51k - maladies des organes génito-urinaires;344,93;9,89;11,01;9,87;6,66;51,45;85,3;56,07;39,38;31,45;11,19;10,11;6,73;15,83
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51l - maladies de l'œil et de ses annexes, de l'oreille de l'apophyse mastoïde;493,41;18,67;53,02;38,75;23,46;44,94;73,17;64,27;59,77;53,1;20,3;28,21;6,76;8,98
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51m - maladies infectieuses et parasitaires;305,83;39,61;74,67;20,88;8,82;30,34;33,77;30,38;28,01;13,48;4,52;11,24;6,76;3,35
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51n - affection de la peau et des tissus sous-cutanés;308,2;15,46;24,11;23,06;22,36;47,21;66,13;30,24;31,37;21,29;6,72;5,64;6,72;7,9
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51o - grossesse, accouchement et puerpéralité;60,45;0,0;0,0;0,0;0,0;11,17;40,32;8,96;0,0;0,0;0,0;0,0;0,0;0,0
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51p - maladies du sang et des organes hématopoïétiques;66,14;;;;;;5,63;6,78;4,5;5,61;5,61;12,37;;0,0
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51q - tumeurs malignes;23,55;0,0;0,0;;0,0;;;0,0;;5,62;;;;1,13
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51r - autres;25,4;15,37;0,0;;0,0;0,0;0,0;;;0,0;;;;2,22
+Ile-de-France;Q51 - pathologie principale à la sortie;Q51s - non renseigné;439,18;49,87;59,81;55,44;56,53;45,0;51,83;42,86;27,1;15,77;7,91;1,13;4,47;21,46
+Ile-de-France;Q52 - patients violents ou non;Q52 - ensemble des patients, violents ou non;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q52 - patients violents ou non;Q52a - patients violents;123,1;3,27;11,01;4,48;5,4;13,48;24,7;15,78;17,95;11,27;6,76;5,6;2,26;1,13
+Ile-de-France;Q52 - patients violents ou non;Q52b - patients non violents;8804,03;453,51;713,42;660,76;727,04;1093,75;1291,55;1014,85;884,13;696,85;399,62;464,11;310,65;93,79
+Ile-de-France;Q52 - patients violents ou non;Q52c - non réponse;1975,87;109,39;144,05;174,22;149,28;211,61;259,14;226,57;180,21;120,61;72,11;51,84;42,77;234,08
+Ile-de-France;Q53 - mode de sortie;Q53 - ensemble des modes de sortie;10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q53 - mode de sortie;Q53a - retour au domicile;8789,54;467,28;783,25;767,58;795,28;1107,63;1338,15;1045,95;885,76;635,26;315,62;263,09;126,67;258,04
+Ile-de-France;Q53 - mode de sortie;Q53b -retour au domicile en HAD;42,21;;;;;10,08;4,44;4,41;;;0,0;0,0;;1,13
+Ile-de-France;Q53 - mode de sortie;Q53c - hospitalisation dans l’établissement;1253,19;75,81;54,12;41,92;53,0;94,22;95,38;90,85;109,94;129,29;118,98;193,11;155,99;40,57
+Ile-de-France;Q53 - mode de sortie;Q53d - hospitalisation dans un autre établissement;249,52;9,93;12,27;9,95;8,88;12,34;29,34;24,75;30,39;23,68;19,15;32,74;30,46;5,65
+Ile-de-France;Q53 - mode de sortie;Q53e - retour en EHPAD;78,53;0,0;0,0;0,0;0,0;;;4,47;;;7,86;20,23;35,86;0,0
+Ile-de-France;Q53 - mode de sortie;Q53f - décès;4,48;0,0;0,0;0,0;0,0;0,0;0,0;0,0;0,0;0,0;;;;0,0
+Ile-de-France;Q53 - mode de sortie;Q53g - sortie contre avis médical;40,39;;;;;;;11,28;6,74;;;;;2,24
+Ile-de-France;Q53 - mode de sortie;Q53h - maison médicale de garde;19,13;;;;;0,0;6,78;4,5;;0,0;;0,0;0,0;1,13
+Ile-de-France;Q53 - mode de sortie;Q53i - parti sans attendre;411,61;;14,38;13,38;16,8;82,27;93,46;67,65;42,78;32,63;13,52;7,86;;20,24
+Ile-de-France;Q53 - mode de sortie;Q53j - non réponse;14,41;1,08;0,0;1,1;0,0;5,55;2,23;3,34;0,0;0,0;0,0;0,0;1,1;0,0
+Ile-de-France;Q54 - reconvocation pour poursuite de soins ou non;Q54 - ensemble des patients (reconvocation pour poursuite de soins);10903,0;566,17;868,48;839,46;881,72;1318,85;1575,38;1257,2;1082,29;828,73;478,5;521,55;355,68;328,99
+Ile-de-France;Q54 - reconvocation pour poursuite de soins ou non;Q54a - reconvocation pour poursuite de soins;512,87;27,41;45,22;55,29;62,04;69,24;70,41;56,89;44,76;31,32;11,15;13,42;8,94;16,78
+Ile-de-France;Q54 - reconvocation pour poursuite de soins ou non;Q54b - pas de reconvocation;8080,45;408,79;691,53;670,23;696,69;1029,45;1238,34;967,47;833,01;597,16;305,56;264,28;151,34;226,6
+Ile-de-France;Q54 - reconvocation pour poursuite de soins ou non;Q54c - non réponse;316,96;34,34;48,71;45,37;42,07;21,28;37,21;30,47;13,54;12,38;6,77;5,62;3,38;15,79
+Ile-de-France;Q54 - reconvocation pour poursuite de soins ou non;Q54d - patients non interrogés (question filtrée);1992,72;95,62;83,01;68,57;80,92;198,87;229,43;202,37;190,98;187,86;155,02;238,23;192,02;69,82
+
